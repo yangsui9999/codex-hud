@@ -8,17 +8,19 @@ The preview uses sample values. It shows 79% used in the five-hour window and 26
 
 ## Install
 
+**Copy this prompt into Codex**
+
+```text
+Add the GitHub repository yangsui9999/codex-hud as a Codex plugin marketplace, install codex-hud@yangsui9999, and verify that the plugin is enabled.
+```
+
+**Manual installation**
+
 You need Git, Python 3.9 or newer available as `python3`, and a Codex CLI with custom status line support. These steps have been tested on macOS with Codex CLI 0.174.0.
 
 ```sh
 codex plugin marketplace add yangsui9999/codex-hud
 codex plugin add codex-hud@yangsui9999
-```
-
-**Copy this prompt into Codex**
-
-```text
-Add the GitHub repository yangsui9999/codex-hud as a Codex plugin marketplace, install codex-hud@yangsui9999, and verify that the plugin is enabled.
 ```
 
 ## Select the HUD
