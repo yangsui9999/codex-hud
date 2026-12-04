@@ -15,6 +15,12 @@ codex plugin marketplace add yangsui9999/codex-hud
 codex plugin add codex-hud@yangsui9999
 ```
 
+**Copy this prompt into Codex**
+
+```text
+Add the GitHub repository yangsui9999/codex-hud as a Codex plugin marketplace, install codex-hud@yangsui9999, and verify that the plugin is enabled.
+```
+
 ## Select the HUD
 
 1. Start Codex in your project directory with `codex -c 'tui.alternate_screen="always"'`. Full-screen mode gives the footer room for all three lines.
