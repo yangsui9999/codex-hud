@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-hud",
+  "version": "0.1.0",
+  "description": "A three-line Codex CLI footer for Git, context, quota and session usage.",
+  "author": { "name": "Yang Sui" },
+  "repository": "https://github.com/yangsui9999/codex-hud",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Codex HUD",
+        "developerName": "Yang Sui",
+        "category": "Productivity",
+        "shortDescription": "Git, context and quota usage in your Codex CLI footer"
+      }
+    }
+  }
+}

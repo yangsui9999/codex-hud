@@ -1,0 +1,6 @@
+Codex HUD
+
+The stdio status line provider is adapted from OpenAI Codex, copyright 2025
+OpenAI. Codex HUD adds the three-line layout, Git and quota display, and
+per-thread session metrics. The upstream sample is distributed under the
+Apache License, Version 2.0.
